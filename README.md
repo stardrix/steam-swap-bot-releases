@@ -2,7 +2,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/stardrix/steam-swap-bot-releases?label=Latest%20Release&style=for-the-badge&color=a855f7)](https://github.com/stardrix/steam-swap-bot-releases/releases/latest)
 
-> The easiest **Steam swap bot for a level up profile**. An automated **1:1 same-set trading card exchange** running 24/7 on your own account — traders give a duplicate card and receive a card they are missing from the same set. No keys, no gems, no currency. Fully integrated with the #1 **Steam bot listing** directory.
+> The easiest **Steam swap bot for a level up profile**. An automated **1:1 same-set trading card exchange** running 24/7 on your own account - traders give a duplicate card and receive a card they are missing from the same set. No keys, no gems, no currency. Fully integrated with the #1 **Steam bot listing** directory.
 
 **[Get a license](https://www.steamtradebots.com/) · [Join Discord](https://discord.gg/XCtgnPsZFU) · [Report an issue](https://github.com/stardrix/steam-swap-bot-releases/issues)**
 
@@ -12,7 +12,7 @@
 
 Steam Swap Bot is a Windows / Linux desktop application built on Electron. It runs a **1:1 same-set card swap service** (the SteamTrade Matcher / STM model) on your Steam account: traders browse your bot's inventory, offer a card they have spare, and take a card they still need from the same game. The bot checks every offer against strict swap rules and accepts it automatically within seconds.
 
-Swap bots are the simplest kind of card bot to run — there is no pricing to manage, no keys or gems to stock, and no rates to keep competitive. Your inventory does the work.
+Swap bots are the simplest kind of card bot to run - there is no pricing to manage, no keys or gems to stock, and no rates to keep competitive. Your inventory does the work.
 
 ### What it swaps
 
@@ -20,8 +20,8 @@ Swap bots are the simplest kind of card bot to run — there is no pricing to ma
 |---|---|
 | Normal trading cards | ✅ 1:1 within the same game |
 | Foil trading cards | ✅ 1:1 within the same game (foil ↔ foil only) |
-| Cards across different games | ❌ Never — same set only |
-| Foil ↔ normal | ❌ Never — a foil card cannot complete a normal badge |
+| Cards across different games | ❌ Never - same set only |
+| Foil ↔ normal | ❌ Never - a foil card cannot complete a normal badge |
 | Gems, emoticons, backgrounds, booster packs | ❌ Rejected on both sides |
 | Keys, currency, items from other games | ❌ Rejected on both sides |
 
@@ -38,6 +38,15 @@ To get the most out of your bot and build trust with your users, take advantage 
 
 ## Key Features
 
+- **Web Chat (new in 2.0.3)**:
+traders can talk to your bot on its page on SteamTradeBots.com, with no friend request. See [Web Chat](#web-chat)
+
+- **Chat Bridge**:
+run your bots from Discord or Telegram, see [Chat Bridge](#chat-bridge-discord--telegram)
+
+- **Steam browser version keeps itself current**:
+Steam rejects trade confirmations from bots that claim an outdated browser version; the bot looks up the current Chrome version and applies a newer one while it runs, with no restart
+
 - **Multi-bot support**:
 run and manage multiple Steam accounts from one dashboard, each with its own credentials, swap settings, card stock and history
 
@@ -45,13 +54,13 @@ run and manage multiple Steam accounts from one dashboard, each with its own cre
 live grid showing every bot's status, swaps completed, card stock and uptime at a glance; start or stop any bot directly from the grid, or use Start All / Stop All
 
 - **Fully automatic 1:1 swapping**:
-traders send their own offers and the bot validates and accepts them within seconds — no input from you
+traders send their own offers and the bot validates and accepts them within seconds - no input from you
 
 - **Strict same-set enforcement**:
 every offer is checked per set, so a card from one game can never be swapped for a card from another, and foil is never swapped for normal
 
 - **Scam-proof offer validation**:
-equal card counts, cards only, no same-card swaps, and a configurable size cap — anything that isn't a clean 1:1 same-set swap is declined with a clear explanation to the trader
+equal card counts, cards only, no same-card swaps, and a configurable size cap - anything that isn't a clean 1:1 same-set swap is declined with a clear explanation to the trader
 
 - **Two swap modes**:
 run in **Any** mode to accept every fair 1:1 swap (most popular with traders), or **Fair** mode to only swap when your bot gains a card it does not already own
@@ -66,10 +75,10 @@ users can type `!check` to see every possible swap with your bot, or `!swap` to 
 cards promised in a pending offer are reserved, so two traders are never offered the same card and nobody gets an "items no longer available" error
 
 - **One active offer per trader**:
-a trader who already has an open offer gets their existing offer link back instead of stacking duplicates — no offer spam
+a trader who already has an open offer gets their existing offer link back instead of stacking duplicates - no offer spam
 
 - **Steam rate-limit resilience**:
-smart inventory caching, patient retries, and serialized mobile confirmations with shared backoff keep trades flowing even when Steam throttles busy IPs — built with VPS hosting in mind
+smart inventory caching, patient retries, and serialized mobile confirmations with shared backoff keep trades flowing even when Steam throttles busy IPs - built with VPS hosting in mind
 
 - **Steam login-throttle handling**:
 if Steam temporarily blocks logins (error 84 / 87), the dashboard shows a live countdown and explains that it is a Steam-side restriction, not a bot fault
@@ -90,7 +99,7 @@ new releases are downloaded and installed silently in the background
 1. Install the app and activate your license
 2. Add your Steam bot account credentials (username, password, shared secret, identity secret)
 3. Choose your swap mode in the Swap Settings tab
-4. Start the bot — it logs into Steam, loads your card inventory, and posts your listing
+4. Start the bot - it logs into Steam, loads your card inventory, and posts your listing
 5. Traders browse your inventory, send a 1:1 same-set offer, and the bot accepts it automatically
 
 Your bot's Steam inventory must be set to **Public** so traders can see the cards you offer.
@@ -107,7 +116,7 @@ Live overview of the bot: status, total cards in stock, games covered, duplicate
 
 ## Multi-Bot Support
 
-Run multiple Steam accounts from one dashboard. Each bot has its own credentials, swap settings, listing key, card stock and swap history — completely isolated from the others.
+Run multiple Steam accounts from one dashboard. Each bot has its own credentials, swap settings, listing key, card stock and swap history - completely isolated from the others.
 
 - Switch between bots with the **Active Bot** selector in the sidebar
 - Add, rename or remove bots at any time from the **Bot Account** page
@@ -128,7 +137,7 @@ Configure your Steam credentials and access settings:
 | Steam Username | The bot account's login name |
 | Steam Password | Account password (stored encrypted) |
 | Steam Web API Key | Required for trade offer processing |
-| Shared Secret | 2FA — the bot generates codes automatically |
+| Shared Secret | 2FA - the bot generates codes automatically |
 | Identity Secret | Auto-confirms trades, no phone needed |
 | Admin Steam IDs | These accounts bypass all swap rules |
 | Owner Profile URL | Shown when users type `!OWNER` |
@@ -145,21 +154,22 @@ This is where you decide which swaps your bot accepts.
 
 | Setting | Description |
 |---|---|
-| **Swap mode** | **Any** — accept every valid 1:1 same-set swap. **Fair** — only swap when the bot gains a card it does not already own. |
+| **Swap mode** | **Any** - accept every valid 1:1 same-set swap. **Fair** - only swap when the bot gains a card it does not already own. |
 | **Keep one of each card** | Never give away the bot's last copy of a card, so it only trades duplicates |
 | **Accept donations** | Auto-accept offers where somebody gives cards and asks for nothing back |
-| **Auto-accept friend requests** | Traders must be friends to use chat commands |
+| **Auto-accept friend requests** | Traders must be friends to use Steam chat commands |
 | **Max cards per trade** | Size cap for a single offer (each side) |
 | **Blocked games** | App IDs the bot will never trade |
-| **Friend-list status text** | Custom "Now Playing" text with live values — `{cards}` `{games}` `{dupes}` `{normal}` `{foil}` `{mode}` |
+| **Answer traders on Steam chat** | On by default. Off stops the bot chatting with traders on Steam, see [What changes on Steam](#what-changes-on-steam) |
+| **Friend-list status text** | Custom "Now Playing" text with live values - `{cards}` `{games}` `{dupes}` `{normal}` `{foil}` `{mode}` |
 
-Changes apply to the running bot instantly — no restart needed.
+Changes apply to the running bot instantly - no restart needed.
 
 ![Swap Settings](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapSettings.png)
 
 ### Which mode should I run?
 
-**Any** mode is what most successful swap bots use. Accepting every fair 1:1 swap makes your bot maximally useful, which is exactly what attracts repeat traders and keeps you visible in the listings. **Fair** mode is for operators who want to grow their own set collection — it protects diversity, but it turns away more traders.
+**Any** mode is what most successful swap bots use. Accepting every fair 1:1 swap makes your bot maximally useful, which is exactly what attracts repeat traders and keeps you visible in the listings. **Fair** mode is for operators who want to grow their own set collection - it protects diversity, but it turns away more traders.
 
 ---
 
@@ -170,7 +180,7 @@ Every incoming offer is checked before it is accepted. If anything fails, the of
 | Rule | Why |
 |---|---|
 | **Strictly 1:1** | Equal card counts on both sides |
-| **Same set, counted per set** | The number of cards leaving a set must equal the number entering it — so "1 Dota card for 1 CS2 card" is rejected even though the totals match |
+| **Same set, counted per set** | The number of cards leaving a set must equal the number entering it - so "1 Dota card for 1 CS2 card" is rejected even though the totals match |
 | **Foil and normal are separate sets** | A foil card cannot complete a normal badge, so cross-border swaps are rejected even within the same game |
 | **Trading cards only** | Gems, emoticons, profile backgrounds, booster packs and items from other games are rejected on both sides |
 | **No same-card swaps** | Swapping a card for the same card helps nobody |
@@ -183,7 +193,7 @@ Every incoming offer is checked before it is accepted. If anything fails, the of
 
 ## Listing
 
-Connect your API key to the #1 verified **Steam bot listing** at SteamTradeBots.com. Your live card stock — total cards, games, duplicates and swap mode — is posted automatically and refreshed on a schedule you choose. Stopping the bot marks your listing offline so traders are never sent to a bot that isn't running.
+Connect your API key to the #1 verified **Steam bot listing** at SteamTradeBots.com. Your live card stock - total cards, games, duplicates and swap mode - is posted automatically and refreshed on a schedule you choose. Stopping the bot marks your listing offline so traders are never sent to a bot that isn't running.
 
 ![Listing](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Listing.png)
 
@@ -191,7 +201,7 @@ Connect your API key to the #1 verified **Steam bot listing** at SteamTradeBots.
 
 ## Swap History
 
-Persistent log of every swap — accepted and declined — that survives restarts. Filter by **Today**, **7 Days**, **30 Days** or **All**. Each row shows the offer ID, the trading partner, how many cards moved each way, and the reason for any decline.
+Persistent log of every swap - accepted and declined - that survives restarts. Filter by **Today**, **7 Days**, **30 Days** or **All**. Each row shows the offer ID, the trading partner, how many cards moved each way, and the reason for any decline.
 
 ![Swap History](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapHistory.png)
 
@@ -199,7 +209,9 @@ Persistent log of every swap — accepted and declined — that survives restart
 
 ## Chat Commands
 
-Traders interact with the bot directly over Steam chat.
+> Traders can also use these on your bot page on SteamTradeBots.com (see [Web Chat](#web-chat)), on Discord or on Telegram. For a safer Steam account, switch **Swap Settings > Steam Chat** off. See [Chat Bridge](#chat-bridge-discord--telegram). The Steam chat column below works with the switch on, which is the default.
+
+Traders swap with these commands:
 
 | Steam chat | Discord / Telegram | What it does | Needs |
 |---|---|---|---|
@@ -218,18 +230,18 @@ unproven account.
 The two spellings are the same command. With the Chat Bridge running the bot rewrites its own
 replies as well, so a usage hint that reads `!CHECK` on Steam reads `/check` on Discord. A trader is never shown a command they cannot type.
 
-
 **On Telegram with more than one bot, name the one you want:** `/stock bot:Low`, `/check bot:Low`.
 Discord does not need this, because the channel already says which bot you are talking to. Telegram
 has no channels, so the name goes on the command. It can sit anywhere in the line and is never
-treated as an argument. A bot called "Gem Trader" also answers to `bot:gem-trader`. With only one
+treated as an argument. A bot called "Alt Bot" also answers to `bot:alt-bot`. With only one
 bot running you can leave it off entirely.
-**Discord and Telegram only.** These are about the bridge itself, so they have no Steam chat
 
 `/botlist` on Telegram shows every bot, whether it is online, and exactly what to type for each.
 It is a Telegram command only: on Discord the channel already tells you which bot you are talking
 to, so there is nothing to list.
-spelling. A trader runs them in the bot's channel or in a direct message.
+
+**Discord and Telegram only.** These commands are about linking your account, so they have no Steam
+chat spelling. A trader runs them in the bot's channel or in a direct message.
 
 | Command | What it does |
 |---|---|
@@ -244,14 +256,38 @@ spelling. A trader runs them in the bot's channel or in a direct message.
 | Command | Description |
 |---|---|
 | `!ADMIN` | List admin commands |
-| `!STATS` | Engine counters — swaps, cards moved, stock, uptime |
+| `!STATS` | Engine counters - swaps, cards moved, stock, uptime |
 | `!REFRESH` | Force an inventory refresh |
 
 > The trader's Steam inventory must be set to **Public** for `!CHECK` and `!SWAP` to work.
 
 ### How matching works
 
-When a trader runs `!CHECK` or `!SWAP`, the bot compares both inventories set by set. A swap is only proposed when the trader gets a card they are **missing**, and gives one they have a **spare** of — so both sides come out ahead. Each missing card is offered only once, because a trader only needs one copy to complete a badge.
+When a trader runs `!CHECK` or `!SWAP`, the bot compares both inventories set by set. A swap is only proposed when the trader gets a card they are **missing**, and gives one they have a **spare** of - so both sides come out ahead. Each missing card is offered only once, because a trader only needs one copy to complete a badge.
+
+---
+
+## Web Chat
+
+Traders can talk to your bot in a chat window on its page on SteamTradeBots.com. They do not need to add the bot as a friend, and trades still arrive as normal Steam trade offers. Web Chat is new in 2.0.3.
+
+### Turn it on
+
+1. Your bot must be listed and visible on SteamTradeBots.com.
+2. In the app, enter the bot's Steam Trade Bots API key under **Listing**. You find the key on the bot's card in **My Bots** on the website.
+3. On the website, open **My Bots** and press **Enable Web Chat** on the bot.
+4. Start the bot. It can take up to 5 minutes to show as online.
+
+Do this once for each bot. The chat is online only while the bot is running.
+
+### What traders can do there
+
+| | Commands |
+|---|---|
+| Without signing in | Help, stock, owner |
+| After **Sign in with Steam** | Find my swaps, send me the swap |
+
+Traders press a button and type no commands. A trader who swaps is asked for their trade URL, and their inventory must be public. Your swap rules apply as usual. The **Steam Chat** switch does not affect Web Chat.
 
 ---
 
@@ -259,7 +295,7 @@ When a trader runs `!CHECK` or `!SWAP`, the bot compares both inventories set by
 
 Let your traders use the bot from **Discord** or **Telegram** instead of Steam chat. Trading still happens through normal Steam trade offers, only the conversation moves.
 
-**Why you might want this.** Steam counts what your account *sends*. A bot that greets every new friend, answers every mistyped command and prints a long help list is producing a lot of outbound messages, and that is what gets an account flagged. The Chat Bridge gives traders a better place to talk, and quietens Steam chat right down.
+**Why you might want this.** Steam counts what your account *sends*. A bot that greets every new friend, answers every mistyped command and prints a long help list is producing a lot of outbound messages, and that is what gets an account flagged. The Chat Bridge gives traders a better place to talk, and lets you switch Steam chat off per bot.
 
 **One Discord bot runs all of your bots.** These settings are app-wide, not per bot, so you only ever need a single token no matter how many bots you run.
 
@@ -289,7 +325,7 @@ Linking is one command and one Steam message, once, forever.
 
 ### 2. Invite it to your server
 
-Start the card bot with the token saved, then open the **Logs** page. The bot prints an invite link at startup:
+Start the swap bot with the token saved, then open the **Logs** page. The bot prints an invite link at startup:
 
 ```
 [Bridge] Invite this bot with https://discord.com/api/oauth2/authorize?client_id=...
@@ -303,11 +339,11 @@ Open that link and pick your server. The permissions it asks for are View Channe
 
 **Chat Bridge** page → **Discord Bot Token** → tick **Accept commands on Discord** → **Save**, then **Stop and Start** the bot. The bridge only attaches when a fresh Steam session comes up.
 
-### 4. Server ID (recommended)
+### 4. Server ID (optional)
 
 In Discord, turn on **Settings → Advanced → Developer Mode**. Right-click your server name → **Copy Server ID**, and paste it into **Server ID**.
 
-Without this, Discord can take up to an hour to publish your commands the first time. With it, they appear immediately. Worth setting even if you only use it while testing.
+Only needed if every command shows up twice in your server, which older versions caused by registering the commands to the server as well as globally. With the Server ID set, the bot clears that extra copy each time it starts. Commands are registered globally either way, so they work in your server and in DMs.
 
 ---
 
@@ -316,10 +352,10 @@ Without this, Discord can take up to an hour to publish your commands the first 
 Each of your bots gets its own channel, named after it, so traders always know which bot they are talking to. **The channel is the bot.**
 
 ```
-CARD BOTS
+SWAP BOTS
   # low          talks to "Low"
   # high         talks to "High"
-  # gem-trader   talks to "Gem Trader"
+  # alt-bot      talks to "Alt Bot"
 ```
 
 A command typed in `#low` goes to Low and nowhere else. No arguments, nothing to remember.
@@ -331,7 +367,7 @@ A command typed in `#low` goes to Low and nowhere else. No arguments, nothing to
 3. Paste it into **Bot Channels Category ID** on the Chat Bridge page and **Save**.
 4. Click **Create / update bot channels**.
 
-Every bot you have configured gets a channel, including when you only run one, so the category always reads as a complete list. Each channel gets a pinned line saying which bot it belongs to, and its topic shows live rates and stock.
+Every bot you have configured gets a channel, including when you only run one, so the category always reads as a complete list. Each channel gets a pinned line saying which bot it belongs to, and its topic shows the bot name.
 
 ### It keeps itself in order
 
@@ -384,24 +420,29 @@ are online, and `/help` repeats it at the bottom whenever more than one bot is r
 can go anywhere in the line and is never read as an argument. With a single bot it can be left
 off entirely, so a one-bot owner never sees any of this.
 
-A bot whose name contains a space, say "Gem Trader", is reached as `bot:gem-trader`, because the
+A bot whose name contains a space, say "Alt Bot", is reached as `bot:alt-bot`, because the
 command line is split on spaces. `/botlist` always shows the form that works.
 
 ---
 
 ## What changes on Steam
 
-Once a bridge is running, Steam chat stops being a menu and becomes a signpost.
+Nothing, until you switch a bot's Steam chat off. Then, with a bridge running, Steam chat stops being a menu and becomes a signpost.
 
-| | Bridge off | Bridge on |
+| | Switch on (default) | Switch off, bridge running |
 |---|---|---|
 | New friend | Full welcome message | Short greeting pointing at Discord or Telegram |
 | `!HELP` | The full command list | One line pointing at Discord or Telegram |
 | An unknown `!command` | "Unknown command" reply | Silence |
-| Someone spamming | Three warnings, then unfriended | Silently timed out, then unfriended |
 | Trading commands | All work | Handled on Discord or Telegram instead |
 
-Every message is worded one of **15 different ways**, because sending identical text to everybody is exactly what looks automated. The bot also pauses and shows Steam's typing indicator rather than replying instantly.
+**Each bot has its own switch**, under **Swap Settings > Steam Chat > Answer traders on Steam chat**. It is **on** by default. Switch it **off** to keep your Steam account safer: the bot stops chatting with traders on Steam, so there is less risk of it being reported or flagged. Traders talk to it on your bot page on SteamTradeBots.com (Web Chat, needs your SteamTradeBots API key), on Discord or on Telegram. With no bridge running, a switched off bot says nothing on Steam at all. It also sends no messages about offers, so a declined offer comes with no reason on Steam.
+
+**Turn [Web Chat](#web-chat) on first**, so traders still have a place to talk on your bot page.
+
+**Tip:** if you switch it off, put the link to your bot page on SteamTradeBots.com in your bot's Steam profile, so traders know where to talk to it.
+
+Each signpost message is worded one of **15 different ways**, because sending identical text to everybody is exactly what looks automated. The bot also pauses and shows Steam's typing indicator rather than replying instantly.
 
 **You are exempt.** Admin SteamIDs keep full command access on Steam, so you never lose control of your own bot.
 
@@ -414,15 +455,13 @@ Two options under **Telling traders where to go**:
 - **Point at my profile** (default). The bot says *"the invite is on my Steam profile"* and never types a link. Steam scores accounts that send links, so this is the quieter choice. **Put your invite in your Steam profile summary first**, or traders hit a dead end.
 - **Post the actual invite link**. Simpler for traders, at the cost of every message carrying a URL.
 
-Either way, fill in **Server Invite Link** with the `https://discord.gg/...` invite you hand to traders. That field is what arms the whole quiet mode: with nowhere to send people, the bot stays talkative on Steam rather than pointing at nothing.
-
-> The friend-list status line on the **Bot Settings** page now understands `{discord}` and `{telegram}` too, so you can advertise your invite there without the bot sending anything at all.
+Either way, fill in **Server Invite Link** with the `https://discord.gg/...` invite you hand to traders. That field is where the signpost points: with no invite there and no Telegram, a switched off bot says nothing at all on Steam.
 
 ---
 
 ### Offering a Steam group invite
 
-Off by default. Switch on **Offer a Steam group invite** and give it a group ID, and the signpost
+Off by default. Switch on **Offer a Steam group invite** and give it a group ID, and on bots with Steam chat switched off the signpost
 gains one closing line:
 
 > Nearly everything runs through Discord now, nicer for everybody trading. The invite is on my
@@ -463,7 +502,8 @@ The bot checks the trade URL actually belongs to the account they verified, so n
 | What you see | What it means |
 |---|---|
 | *"That kind of interaction is not handled here"* | **Interactions Endpoint URL is set** in the Discord developer portal. Clear it. |
-| *"This command is outdated"* | Discord is still publishing your commands. Set the **Server ID** for instant registration, and press Ctrl+R in Discord. |
+| *"This command is outdated"* | Discord is still publishing your commands. Wait a minute and press Ctrl+R in Discord. |
+| Every command is listed twice | Left over from an older version that also registered the commands to your server. Set the **Server ID**, restart the bot once, then press Ctrl+R in Discord. |
 | Commands do not appear at all | The bot was invited without the `applications.commands` scope. Re-invite using the link in your Logs. |
 | Channels are not created | The bot is missing **Manage Channels** on that category, or the Category ID is a name rather than an id. |
 | Duplicate channels | Give the bot **View Channels** on the category. It cannot see what it already made. |
@@ -490,7 +530,7 @@ Live feed of Steam chat messages and incoming trade offers, with each trader's S
 
 Raw bot log output with INFO, WARN, and ERROR entries. One-click clear.
 
-The **🛟 Support Report** button gathers everything support needs — app version, OS, bot state, and the recent log — into one report, copied to your clipboard and saved as a file. Passwords, secrets, and API keys are never included. If something goes wrong, send that one paste instead of screenshots.
+The **🛟 Support Report** button gathers everything support needs - app version, OS, bot state, and the recent log - into one report, copied to your clipboard and saved as a file. Passwords, secrets, and API keys are never included. If something goes wrong, send that one paste instead of screenshots.
 
 ![Logs](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Logs.png)
 
@@ -498,7 +538,7 @@ The **🛟 Support Report** button gathers everything support needs — app vers
 
 ## Getting a License
 
-Visit **[steamtradebots.com](https://www.steamtradebots.com/)** to purchase and activate a license. Paste your key into the License tab and the bot activates instantly — you only do this once, the license is remembered between restarts.
+Visit **[steamtradebots.com](https://www.steamtradebots.com/)** to purchase and activate a license. Paste your key into the License tab and the bot activates instantly - you only do this once, the license is remembered between restarts.
 
 The license is tied to your machine and re-checked automatically while the bot runs. If you are on a time-limited plan you will see a reminder in the app before it expires.
 
@@ -522,9 +562,9 @@ The bot works on datacenter/VPS hosting out of the box: inventory requests retry
 
 ### Choosing a VPS provider
 
-Steam rate-limits by IP address, and an IP's history matters: ranges belonging to popular budget hosts are shared with many other Steam bots, so they often arrive pre-throttled. For the smoothest experience we recommend a **premium VPS provider with a clean, dedicated IP** over the cheapest option — the few extra euros per month buy you an IP reputation that Steam treats far better.
+Steam rate-limits by IP address, and an IP's history matters: ranges belonging to popular budget hosts are shared with many other Steam bots, so they often arrive pre-throttled. For the smoothest experience we recommend a **premium VPS provider with a clean, dedicated IP** over the cheapest option - the few extra euros per month buy you an IP reputation that Steam treats far better.
 
-Before committing to a provider (or after receiving a new IP), you can test it in seconds: open `https://steamcommunity.com/inventory/<your-bot-steamid64>/753/6` in a browser on the VPS. A JSON response means the IP is fine; an immediate error on the very first request means the IP range is throttled — ask your host for a different IP or pick another provider.
+Before committing to a provider (or after receiving a new IP), you can test it in seconds: open `https://steamcommunity.com/inventory/<your-bot-steamid64>/753/6` in a browser on the VPS. A JSON response means the IP is fine; an immediate error on the very first request means the IP range is throttled - ask your host for a different IP or pick another provider.
 
 ---
 
