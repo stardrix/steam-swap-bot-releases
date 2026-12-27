@@ -39,7 +39,7 @@ To get the most out of your bot and build trust with your users, take advantage 
 ## Key Features
 
 - **Web Chat (new in 2.0.3)**:
-traders can talk to your bot on its page on SteamTradeBots.com, with no friend request. See [Web Chat](#web-chat)
+traders can talk to your bot on its page on SteamTradeBots.com, with no friend request. From 2.0.6 each bot has its own switch for it in the app, off by default. See [Web Chat](#web-chat)
 
 - **Chat Bridge**:
 run your bots from Discord or Telegram, see [Chat Bridge](#chat-bridge-discord--telegram)
@@ -275,10 +275,13 @@ Traders can talk to your bot in a chat window on its page on SteamTradeBots.com.
 
 1. Your bot must be listed and visible on SteamTradeBots.com.
 2. In the app, enter the bot's Steam Trade Bots API key under **Listing**. You find the key on the bot's card in **My Bots** on the website.
-3. On the website, open **My Bots** and press **Enable Web Chat** on the bot.
-4. Start the bot. It can take up to 5 minutes to show as online.
+3. From version 2.0.6: in the app, select the bot, open **Chat Bridge** and switch on **Web Chat - SteamTradeBots.com**. It is **off** by default and applies at once.
+4. On the website, open **My Bots** and press **Enable Web Chat** on the bot.
+5. Start the bot. It can take up to 5 minutes to show as online.
 
-Do this once for each bot. The chat is online only while the bot is running.
+Do this once for each bot. The chat is online only while the bot is running. While the switch in the app is off, the bot does not contact the website for Web Chat.
+
+**Already using Web Chat?** Versions before 2.0.6 have no switch in the app. After you update, switch it on for each bot, or the chat on your bot page stops working. This matters most for a bot with **Steam Chat** off: without Discord or Telegram, traders cannot chat with it until Web Chat is on.
 
 ### What traders can do there
 
@@ -297,7 +300,7 @@ Let your traders use the bot from **Discord** or **Telegram** instead of Steam c
 
 **Why you might want this.** Steam counts what your account *sends*. A bot that greets every new friend, answers every mistyped command and prints a long help list is producing a lot of outbound messages, and that is what gets an account flagged. The Chat Bridge gives traders a better place to talk, and lets you switch Steam chat off per bot.
 
-**One Discord bot runs all of your bots.** These settings are app-wide, not per bot, so you only ever need a single token no matter how many bots you run.
+**One Discord bot runs all of your bots.** The Discord and Telegram settings are app-wide, not per bot, so you only ever need a single token no matter how many bots you run.
 
 ### What traders can do without linking anything
 
@@ -438,7 +441,7 @@ Nothing, until you switch a bot's Steam chat off. Then, with a bridge running, S
 
 **Each bot has its own switch**, under **Swap Settings > Steam Chat > Answer traders on Steam chat**. It is **on** by default. Switch it **off** to keep your Steam account safer: the bot stops chatting with traders on Steam, so there is less risk of it being reported or flagged. Traders talk to it on your bot page on SteamTradeBots.com (Web Chat, needs your SteamTradeBots API key), on Discord or on Telegram. With no bridge running, a switched off bot says nothing on Steam at all. It also sends no messages about offers, so a declined offer comes with no reason on Steam.
 
-**Turn [Web Chat](#web-chat) on first**, so traders still have a place to talk on your bot page.
+**Turn [Web Chat](#web-chat) on first** (from 2.0.6 that means the switch in the app and **Enable Web Chat** on the website), so traders still have a place to talk on your bot page.
 
 **Tip:** if you switch it off, put the link to your bot page on SteamTradeBots.com in your bot's Steam profile, so traders know where to talk to it.
 
@@ -511,7 +514,7 @@ The bot checks the trade URL actually belongs to the account they verified, so n
 The **Logs** page shows a line the moment any command arrives:
 
 ```
-discord: interaction received: rates
+discord: interaction received: stock
 ```
 
 If a trader reports a problem and that line is missing, Discord never reached the bot, so the cause is one of the first three rows above. If it is there, the log will say what happened next.
