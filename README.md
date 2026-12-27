@@ -110,7 +110,7 @@ Your bot's Steam inventory must be set to **Public** so traders can see the card
 
 Live overview of the bot: status, total cards in stock, games covered, duplicates available to swap, completed swaps, and the swap rules currently in force.
 
-![Dashboard](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Dashborad.png)
+![Dashboard](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Dashborad.png?v=1798375619)
 
 ---
 
@@ -124,6 +124,8 @@ Run multiple Steam accounts from one dashboard. Each bot has its own credentials
 - Start or stop bots individually, or use **Start All** / **Stop All**
 
 One bot going offline, hitting a Steam rate limit or being stopped has no effect on the others.
+
+![Bot Overview](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/BotOverview.png?v=1798375619)
 
 ---
 
@@ -144,7 +146,7 @@ Configure your Steam credentials and access settings:
 
 All secret fields are hidden behind a reveal toggle.
 
-![Bot Account](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/BotAccount.png)
+![Bot Account](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/BotAccount.png?v=1798375619)
 
 ---
 
@@ -165,7 +167,7 @@ This is where you decide which swaps your bot accepts.
 
 Changes apply to the running bot instantly - no restart needed.
 
-![Swap Settings](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapSettings.png)
+![Swap Settings](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapSettings.png?v=1798375619)
 
 ### Which mode should I run?
 
@@ -195,7 +197,7 @@ Every incoming offer is checked before it is accepted. If anything fails, the of
 
 Connect your API key to the #1 verified **Steam bot listing** at SteamTradeBots.com. Your live card stock - total cards, games, duplicates and swap mode - is posted automatically and refreshed on a schedule you choose. Stopping the bot marks your listing offline so traders are never sent to a bot that isn't running.
 
-![Listing](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Listing.png)
+![Listing](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Listing.png?v=1798375619)
 
 ---
 
@@ -203,7 +205,7 @@ Connect your API key to the #1 verified **Steam bot listing** at SteamTradeBots.
 
 Persistent log of every swap - accepted and declined - that survives restarts. Filter by **Today**, **7 Days**, **30 Days** or **All**. Each row shows the offer ID, the trading partner, how many cards moved each way, and the reason for any decline.
 
-![Swap History](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapHistory.png)
+![Swap History](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/SwapHistory.png?v=1798375619)
 
 ---
 
@@ -301,6 +303,8 @@ Let your traders use the bot from **Discord** or **Telegram** instead of Steam c
 **Why you might want this.** Steam counts what your account *sends*. A bot that greets every new friend, answers every mistyped command and prints a long help list is producing a lot of outbound messages, and that is what gets an account flagged. The Chat Bridge gives traders a better place to talk, and lets you switch Steam chat off per bot.
 
 **One Discord bot runs all of your bots.** The Discord and Telegram settings are app-wide, not per bot, so you only ever need a single token no matter how many bots you run.
+
+![Chat Bridge](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/ChatBridge.png?v=1798375619)
 
 ### What traders can do without linking anything
 
@@ -525,7 +529,7 @@ If a trader reports a problem and that line is missing, Discord never reached th
 
 Live feed of Steam chat messages and incoming trade offers, with each trader's Steam ID and the bot's response.
 
-![Chat Monitor](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/ChatMonitor.png)
+![Chat Monitor](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/ChatMonitor.png?v=1798375619)
 
 ---
 
@@ -535,7 +539,7 @@ Raw bot log output with INFO, WARN, and ERROR entries. One-click clear.
 
 The **🛟 Support Report** button gathers everything support needs - app version, OS, bot state, and the recent log - into one report, copied to your clipboard and saved as a file. Passwords, secrets, and API keys are never included. If something goes wrong, send that one paste instead of screenshots.
 
-![Logs](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Logs.png)
+![Logs](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/Logs.png?v=1798375619)
 
 ---
 
@@ -545,7 +549,7 @@ Visit **[steamtradebots.com](https://www.steamtradebots.com/)** to purchase and 
 
 The license is tied to your machine and re-checked automatically while the bot runs. If you are on a time-limited plan you will see a reminder in the app before it expires.
 
-![License](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/License.png)
+![License](https://www.steamtradebots.com/assets/images/Bots/SteamSwapBot/License.png?v=1798375619)
 
 ---
 
